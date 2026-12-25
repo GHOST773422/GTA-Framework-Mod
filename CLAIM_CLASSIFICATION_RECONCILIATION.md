@@ -34,9 +34,9 @@ This register uses mutually exclusive classifications. Each claim appears in exa
 **Reconciled:** 22 claims at 79% (unchanged — these are directly verified)
 **Details:** All 22 verified claims have direct binary or archive evidence:
 - IMG archive format (512-byte header, 40-byte entries, 16316 files)
-- DLL import table (13 DLLs, 214 functions + 4 delay-load)
+- DLL import table (13 DLLs, 215 regular + 4 delay-load functions)
 - CLEO/ASI distinction
-- Audio system (21 functions across 4 DLLs)
+- Audio system (21 functions across 4 DLLs — but note: 13 audio-related imported functions; behavior partially verified)
 - RenderWare 3.x + D3D9 delay-loaded
 - Entity architectures (vehicle: 110, pedestrian: 140, object: 3500)
 - Animation architecture (CAnimManager, blocks, associations)
