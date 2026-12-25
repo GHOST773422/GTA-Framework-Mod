@@ -1,0 +1,48 @@
+# Build output
+/build/
+/out/
+/bin/
+/obj/
+/cmake-build-*/
+/_debug/
+/_release/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+ipch/
+*.VC.db
+*.VC.VC.opendb
+
+# Compiled binaries and debug symbols
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.asi
+*.exe
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Logs, crash dumps, and temporary files
+*.log
+*.dmp
+*.tmp
+*.bak
+*.old
+
+# Generated analysis output (keep curated reports under docs/)
+analysis-output/
+ghidra-cache/
